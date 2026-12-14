@@ -22,6 +22,6 @@ if [[ ! -d json-tui ]]; then
     git clone --depth 1 https://github.com/na-trium-144/json-tui
 fi
 cd json-tui
-cmake -Bbuild -DCMAKE_INSTALL_PREFIX=$HOME/.local $flags
+cmake -Bbuild -DCMAKE_INSTALL_PREFIX=$HOME/.local -DCMAKE_POLICY_VERSION_MINIMUM=3.5 $flags
 cmake --build build --target install -j$(nproc)
 popd

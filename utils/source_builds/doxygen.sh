@@ -27,6 +27,6 @@ if [[ ! -d doxygen ]]; then
     git clone --depth 1 -b Release_1_9_7 https://github.com/doxygen/doxygen.git
 fi
 cd doxygen
-cmake -Bbuild -DCMAKE_INSTALL_PREFIX=$HOME/.local $flags
+cmake -Bbuild -DCMAKE_INSTALL_PREFIX=$HOME/.local -DCMAKE_POLICY_VERSION_MINIMUM=3.5 $flags
 cmake --build build --target install -j$(nproc)
 popd
