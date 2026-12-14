@@ -49,7 +49,7 @@ type ninja 1>/dev/null 2>&1 && export CMAKE_GENERATOR=Ninja
 export PATH="/opt/webcface/bin:${PATH}"
 export PATH="/opt/mujoco/bin:${PATH}"
 export PATH="${PATH}:${HOME}/.robotech/bin"
-export PATH="${HOME}/.local/bin:${PATH}"
+export PATH="${HOME}/.local/bin:$_winhome/.local/bin:${PATH}"
 
 if [[ "${_uname}" = "MINGW64_NT" ]] && [[ -z "$(ps -ef | grep git-core)" ]] && [[ -d "$HOME/.cache/git/credential" ]]; then
     echo "git-core not running - removing git credential cache"
